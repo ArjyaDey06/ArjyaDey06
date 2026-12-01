@@ -12,6 +12,13 @@ I build software end to end. From responsive web interfaces and backend APIs to 
 
 Based in Thane, IN. **Open to early career software engineering roles** where I can ship real products, learn from strong teams, and take ownership of hard problems.
 
+## Live work
+
+| | Project | Link |
+|:--:|:--|:--|
+| 🎓 | **DSA Club APSIT Platform** | [dsaclubapsit.edu.in](https://dsaclubapsit.edu.in/) |
+| ✨ | **UniqCulture Discoveries Private Limited** | [uniqculture.com](https://www.uniqculture.com/) |
+
 ## What I build
 
 | | Focus | Stack |
