@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="72" viewBox="0 0 430 72" role="img" aria-label="LinkedIn">
+<style>.d{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect x=".5" y=".5" width="429" height="71" rx="14" fill="#FF5A36" stroke="#FF5A36"/>
+<text x="24" y="32" class="d" font-size="19" font-weight="700" letter-spacing="-.3" fill="#111111">LinkedIn</text>
+<text x="24" y="53" class="m" font-size="12" fill="#111111" fill-opacity="0.78">/in/arjya-dey-17b004319</text>
+<path d="M390 43 L404 29 M393 29 H404 V40" stroke="#111111" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

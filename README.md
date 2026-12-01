@@ -1,0 +1,75 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <img src="./assets/banner-light.svg" width="100%" alt="Arjya Dey — I build full-stack, data and AI software that ships. Open to early career roles." />
+</picture>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arjya-dey-17b004319/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><img src="./assets/link-linkedin-light.svg" width="49%" alt="LinkedIn" /></picture></a>
+  <a href="mailto:arjyadey180@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" width="49%" alt="Email" /></picture></a>
+</p>
+
+I build software end-to-end — from responsive web interfaces and backend APIs to data pipelines, workflow automation, and AI agent systems.
+
+Based in Thane, IN. **Open to early career software engineering roles** where I can ship real products, learn from strong teams, and take ownership of hard problems.
+
+## What I build
+
+| | Focus | Stack |
+|:--:|:--|:--|
+| ⚡ | **Full-Stack Web Apps** | Next.js, React, TypeScript, Tailwind CSS, FastAPI, Django, Node.js, GraphQL |
+| 🤖 | **AI & Agent Systems** | LangChain, LangGraph, Qdrant, Python |
+| 📊 | **Data & BI Pipelines** | Python, SQL, Pandas, NumPy, Power BI, Tableau, PostgreSQL, Neo4j |
+| ⚙️ | **Automation & Cloud** | Kestra, n8n, Docker, AWS, Vercel, GitHub Actions |
+
+<sub>Most of my flagship builds live in private repositories for now — public work is in [repositories](https://github.com/ArjyaDey06?tab=repositories).</sub>
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+  <img src="./assets/pulse-light.svg" width="100%" alt="Weekly contributions over the last year" />
+</picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-extended.vercel.app/api?username=ArjyaDey06&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=A0A0A0&icon_color=FF5A36&rank_icon=github&ring_color=FF5A36&include_all_commits=true&count_private=true" />
+    <img height="150" src="https://github-readme-stats-extended.vercel.app/api?username=ArjyaDey06&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&text_color=555555&icon_color=FF5A36&rank_icon=github&ring_color=FF5A36&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=ArjyaDey06&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=A0A0A0&langs_count=8" />
+    <img height="150" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=ArjyaDey06&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=555555&langs_count=8" alt="Most used languages" />
+  </picture>
+</p>
+
+**Lately**
+
+<!-- ACTIVITY:START -->
+_Refreshing automatically on next GitHub Actions run._
+<!-- ACTIVITY:END -->
+
+## Toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,c,nextjs,react,vite,tailwind,fastapi,django,graphql,express&perline=12&theme=dark" alt="Languages, frontend, and backend" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,aws,githubactions,github,git,vercel,docker,supabase,mongodb,firebase,neo4j,postgres&perline=12&theme=dark" alt="Cloud, DevOps, and databases" />
+</p>
+
+- **Languages:** Python · SQL · JavaScript · TypeScript · C
+- **Frontend:** Next.js · React · Vite · Framer Motion · Tailwind CSS
+- **Backend:** FastAPI · Django · GraphQL · Express.js · Node.js
+- **AI & ML:** LangChain · LangGraph · Qdrant
+- **Data & BI:** NumPy · Pandas · Power BI · Tableau
+- **Workflow & Automation:** Kestra · n8n
+- **Databases:** PostgreSQL · Supabase · MongoDB · Firebase · Neo4j
+- **Cloud & DevOps:** AWS · Docker · Vercel · GitHub Actions · Git
+
+---
+
+<p align="center">
+  <a href="https://github.com/ArjyaDey06"><strong>github.com/ArjyaDey06</strong></a>
+  <br />
+<!-- LAST_UPDATED:START -->
+<sub>Refreshed automatically · December 1, 2026</sub>
+<!-- LAST_UPDATED:END -->
+</p>

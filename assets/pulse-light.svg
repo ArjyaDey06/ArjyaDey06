@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Contribution pulse awaiting sync">
+<style>.d{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect width="1200" height="300" rx="20" fill="#F5F5F5"/>
+<text x="56" y="72" class="d" font-size="36" font-weight="800" fill="#111111">Pulse chart ready</text>
+<text x="56" y="102" class="m" font-size="14" fill="#555555">Run the "Refresh profile" GitHub Action to populate live 52-week stats.</text>
+<line x1="56" y1="250.5" x2="1144" y2="250.5" stroke="#E0E0E0"/>
+</svg>

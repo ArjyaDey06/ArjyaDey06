@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Arjya Dey, software engineer.">
+<style>
+.d{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+</style>
+<rect width="1200" height="360" rx="22" fill="#111111"/>
+<text x="58" y="74" class="m" font-size="14" fill="#A0A0A0">~/ArjyaDey06</text>
+<text x="54" y="160" class="d" font-size="84" font-weight="800" letter-spacing="-3.5" fill="#FFFFFF">Arjya</text>
+<text x="54" y="240" class="d" font-size="84" font-weight="800" letter-spacing="-3.5" fill="#FFFFFF">Dey<tspan fill="#FF5A36">.</tspan></text>
+<text x="58" y="282" class="d" font-size="22" font-weight="500" fill="#A0A0A0">I build full-stack, data and AI software that ships.</text>
+<g transform="translate(706 232) rotate(-5)">
+<rect width="246" height="40" rx="6" fill="#FF5A36"/>
+<text x="16" y="25" class="m" font-size="14" font-weight="700" fill="#111111">open to early career roles</text></g>
+<line x1="56" y1="312" x2="1144" y2="312" stroke="#262626"/>
+<text x="58" y="338" class="m" font-size="14" fill="#A0A0A0">heads down on private builds</text>
+<text x="1144" y="338" class="m" font-size="14" fill="#A0A0A0" text-anchor="end">Thane, IN · awaiting first sync</text>
+</svg>
