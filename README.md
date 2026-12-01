@@ -8,7 +8,7 @@
   <a href="mailto:arjyadey180@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><img src="./assets/link-email-light.svg" width="49%" alt="Email" /></picture></a>
 </p>
 
-I build software end-to-end — from responsive web interfaces and backend APIs to data pipelines, workflow automation, and AI agent systems.
+I build software end to end. From responsive web interfaces and backend APIs to data pipelines, workflow automation, and AI agent systems.
 
 Based in Thane, IN. **Open to early career software engineering roles** where I can ship real products, learn from strong teams, and take ownership of hard problems.
 
