@@ -44,7 +44,8 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 **Lately**
 
 <!-- ACTIVITY:START -->
-_Refreshing automatically on next GitHub Actions run._
+- <sub>Nov 13</sub>&nbsp; Open-sourced [AnushkasHW](https://github.com/ArjyaDey06/AnushkasHW)
+- <sub>Nov 15</sub>&nbsp; Pushed to [MeticStudio](https://github.com/ArjyaDey06/MeticStudio)
 <!-- ACTIVITY:END -->
 
 ## Toolkit
