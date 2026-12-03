@@ -79,6 +79,6 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
   <a href="https://github.com/ArjyaDey06"><strong>github.com/ArjyaDey06</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 2, 2026</sub>
+<sub>Refreshed automatically · December 3, 2026</sub>
 <!-- LAST_UPDATED:END -->
 </p>
