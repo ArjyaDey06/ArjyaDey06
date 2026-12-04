@@ -51,6 +51,7 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 **Lately**
 
 <!-- ACTIVITY:START -->
+- <sub>Oct 31</sub>&nbsp; Open-sourced [Texy](https://github.com/ArjyaDey06/Texy)
 - <sub>Dec 1</sub>&nbsp; Pushed to [ArjyaDey06](https://github.com/ArjyaDey06/ArjyaDey06)
 - <sub>Nov 13</sub>&nbsp; Open-sourced [AnushkasHW](https://github.com/ArjyaDey06/AnushkasHW)
 - <sub>Nov 15</sub>&nbsp; Pushed to [MeticStudio](https://github.com/ArjyaDey06/MeticStudio)
@@ -79,6 +80,6 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
   <a href="https://github.com/ArjyaDey06"><strong>github.com/ArjyaDey06</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 3, 2026</sub>
+<sub>Refreshed automatically · December 4, 2026</sub>
 <!-- LAST_UPDATED:END -->
 </p>
