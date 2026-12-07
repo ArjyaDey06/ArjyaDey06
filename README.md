@@ -65,17 +65,17 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
   <br />
   <img src="https://skillicons.dev/icons?i=nodejs,aws,githubactions,github,git,vercel,docker,supabase,mongodb,firebase,postgres&perline=11&theme=dark" alt="Cloud, DevOps, and databases" />
   <br />
-  <img src="./assets/Framer-Logo--Streamline-Logos.svg" height="44" alt="Framer Motion" />&nbsp;
-  <img src="./assets/flask-light.svg" height="44" alt="Flask" />&nbsp;
-  <img src="./assets/langgraph.svg" height="44" alt="LangGraph" />&nbsp;
-  <img src="./assets/langsmith.svg" height="44" alt="LangSmith" />&nbsp;
-  <img src="./assets/qdrant.svg" height="44" alt="Qdrant" />&nbsp;
-  <img src="./assets/numpy.svg" height="44" alt="NumPy" />&nbsp;
-  <img src="./assets/pandas.svg" height="44" alt="Pandas" />&nbsp;
-  <img src="./assets/powerbi.svg" height="44" alt="Power BI" />&nbsp;
-  <img src="./assets/kestra.svg" height="44" alt="Kestra" />&nbsp;
-  <img src="./assets/neo4j.svg" height="44" alt="Neo4j" />&nbsp;
-  <img src="./assets/railway.svg" height="44" alt="Railway" />
+  <img src="./assets/framer.svg" width="44" height="44" alt="Framer Motion" />&nbsp;
+  <img src="./assets/flask-light.svg" width="44" height="44" alt="Flask" />&nbsp;
+  <img src="./assets/langgraph.svg" width="44" height="44" alt="LangGraph" />&nbsp;
+  <img src="./assets/langsmith.svg" width="44" height="44" alt="LangSmith" />&nbsp;
+  <img src="./assets/qdrant.svg" width="44" height="44" alt="Qdrant" />&nbsp;
+  <img src="./assets/numpy.svg" width="44" height="44" alt="NumPy" />&nbsp;
+  <img src="./assets/pandas.svg" width="44" height="44" alt="Pandas" />&nbsp;
+  <img src="./assets/powerbi.svg" width="44" height="44" alt="Power BI" />&nbsp;
+  <img src="./assets/kestra.svg" width="44" height="44" alt="Kestra" />&nbsp;
+  <img src="./assets/neo4j.svg" width="44" height="44" alt="Neo4j" />&nbsp;
+  <img src="./assets/railway.svg" width="44" height="44" alt="Railway" />
 </p>
 
 - **Languages:** Python · SQL · JavaScript · TypeScript · C
