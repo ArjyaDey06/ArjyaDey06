@@ -26,7 +26,7 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 | ⚡ | **Full-Stack Web Apps** | Next.js, React, TypeScript, Tailwind CSS, FastAPI, Django, Node.js, GraphQL |
 | 🤖 | **AI & Agent Systems** | LangChain, LangGraph, Qdrant, Python |
 | 📊 | **Data & BI Pipelines** | Python, SQL, Pandas, NumPy, Power BI, Tableau, PostgreSQL, Neo4j |
-| ⚙️ | **Automation & Cloud** | Kestra, n8n, Docker, AWS, Vercel, GitHub Actions |
+| ⚙️ | **Automation & Cloud** | Kestra, n8n, Docker, AWS, Vercel, Railway, GitHub Actions |
 
 <sub>Most of my flagship builds live in private repositories for now — public work is in [repositories](https://github.com/ArjyaDey06?tab=repositories).</sub>
 
@@ -63,17 +63,29 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,c,nextjs,react,vite,tailwind,fastapi,django,graphql,express&perline=12&theme=dark" alt="Languages, frontend, and backend" />
   <br />
-  <img src="https://skillicons.dev/icons?i=nodejs,aws,githubactions,github,git,vercel,docker,supabase,mongodb,firebase,neo4j,postgres&perline=12&theme=dark" alt="Cloud, DevOps, and databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,aws,githubactions,github,git,vercel,docker,supabase,mongodb,firebase,postgres&perline=11&theme=dark" alt="Cloud, DevOps, and databases" />
+  <br />
+  <img src="./assets/Framer-Logo--Streamline-Logos.svg" height="44" alt="Framer Motion" />&nbsp;
+  <img src="./assets/flask-light.svg" height="44" alt="Flask" />&nbsp;
+  <img src="./assets/langgraph.svg" height="44" alt="LangGraph" />&nbsp;
+  <img src="./assets/langsmith.svg" height="44" alt="LangSmith" />&nbsp;
+  <img src="./assets/qdrant.svg" height="44" alt="Qdrant" />&nbsp;
+  <img src="./assets/numpy.svg" height="44" alt="NumPy" />&nbsp;
+  <img src="./assets/pandas.svg" height="44" alt="Pandas" />&nbsp;
+  <img src="./assets/powerbi.svg" height="44" alt="Power BI" />&nbsp;
+  <img src="./assets/kestra.svg" height="44" alt="Kestra" />&nbsp;
+  <img src="./assets/neo4j.svg" height="44" alt="Neo4j" />&nbsp;
+  <img src="./assets/railway.svg" height="44" alt="Railway" />
 </p>
 
 - **Languages:** Python · SQL · JavaScript · TypeScript · C
 - **Frontend:** Next.js · React · Vite · Framer Motion · Tailwind CSS
-- **Backend:** FastAPI · Django · GraphQL · Express.js · Node.js
-- **AI & ML:** LangChain · LangGraph · Qdrant
+- **Backend:** FastAPI · Django · GraphQL · Express.js · Node.js · Flask 
+- **AI & ML:** LangChain · LangGraph · LangSmith · Qdrant
 - **Data & BI:** NumPy · Pandas · Power BI · Tableau
 - **Workflow & Automation:** Kestra · n8n
 - **Databases:** PostgreSQL · Supabase · MongoDB · Firebase · Neo4j
-- **Cloud & DevOps:** AWS · Docker · Vercel · GitHub Actions · Git
+- **Cloud & DevOps:** AWS · Docker · Vercel · Railway · GitHub Actions · Git
 
 ---
 
