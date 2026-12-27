@@ -16,7 +16,7 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 
 | | Project | Link |
 |:--:|:--|:--|
-| 🎓 | **DSA Club APSIT Platform** | [dsaclubapsit.edu.in](https://dsaclubapsit.edu.in/) |
+| 🎓 | **DSA Club APSIT Platform** | [dsaclub.apsit.edu.in](https://dsaclubapsit.edu.in/) |
 | ✨ | **UniqCulture Discoveries Private Limited** | [uniqculture.com](https://www.uniqculture.com/) |
 
 ## What I build
