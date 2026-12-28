@@ -16,7 +16,7 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 
 | | Project | What it does |
 |:--:|:--|:--|
-| 🎓 | **[DSA Club APSIT Platform](https://dsaclubapsit.edu.in/)** | Official ecosystem for DSA Club APSIT — member onboarding, event management, attendance tracking, certificate issuance, and blogs. |
+| 🎓 | **[DSA Club APSIT Platform](https://dsaclub.apsit.edu.in/)** | Official ecosystem for DSA Club APSIT — member onboarding, event management, attendance tracking, certificate issuance, and blogs. |
 | ✨ | **[UniqCulture](https://www.uniqculture.com/)** | Revamped company website for UniqCulture Discoveries Private Limited. |
 | ✍️ | <a href="https://github.com/ArjyaDey06/Texy"><strong>Texy</strong></a> · <a href="https://texy-beta.vercel.app/">live</a> | Collaborative research paper studio. Write in a rich-text editor, import `.zip` journal/university templates, and compile Overleaf-grade LaTeX PDFs in one click. <br><sub>Next.js · TypeScript · Tiptap · Firebase · Supabase · TeX Live</sub> |
 | ⚡ | <a href="https://github.com/ArjyaDey06/Runmark"><strong>Runmark</strong></a> · <a href="https://runmarkdev.vercel.app/">live</a> | Every red build explains itself. Monitors GitHub Actions, Vercel & Railway deploys and generates AI root-cause reports verified verbatim against real job logs. <br><sub>Next.js · FastAPI · PostgreSQL · Redis · Groq</sub> |
@@ -53,11 +53,9 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 **Lately**
 
 <!-- ACTIVITY:START -->
-- <sub>Dec 4</sub>&nbsp; Pushed to [Texy](https://github.com/ArjyaDey06/Texy)
+- <sub>Dec 7</sub>&nbsp; Pushed to [ArjyaDey06](https://github.com/ArjyaDey06/ArjyaDey06)
+- <sub>Dec 7</sub>&nbsp; Pushed to [Texy](https://github.com/ArjyaDey06/Texy)
 - <sub>Oct 31</sub>&nbsp; Open-sourced [Texy](https://github.com/ArjyaDey06/Texy)
-- <sub>Dec 1</sub>&nbsp; Pushed to [ArjyaDey06](https://github.com/ArjyaDey06/ArjyaDey06)
-- <sub>Nov 13</sub>&nbsp; Open-sourced [AnushkasHW](https://github.com/ArjyaDey06/AnushkasHW)
-- <sub>Nov 15</sub>&nbsp; Pushed to [MeticStudio](https://github.com/ArjyaDey06/MeticStudio)
 <!-- ACTIVITY:END -->
 
 ## Toolkit
@@ -95,6 +93,6 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
   <a href="https://github.com/ArjyaDey06"><strong>github.com/ArjyaDey06</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 7, 2026</sub>
+<sub>Refreshed automatically · December 28, 2026</sub>
 <!-- LAST_UPDATED:END -->
 </p>
