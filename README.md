@@ -18,8 +18,8 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 |:--:|:--|:--|
 | 🎓 | **[DSA Club APSIT Platform](https://dsaclub.apsit.edu.in/)** | Official ecosystem for DSA Club APSIT — member onboarding, event management, attendance tracking, certificate issuance, and blogs. |
 | ✨ | **[UniqCulture](https://www.uniqculture.com/)** | Revamped company website for UniqCulture Discoveries Private Limited. |
-| ✍️ | <a href="https://github.com/ArjyaDey06/Texy"><strong>Texy</strong></a> · <a href="https://texy-beta.vercel.app/">live</a> | Collaborative research paper studio. Write in a rich-text editor, import `.zip` journal/university templates, and compile Overleaf-grade LaTeX PDFs in one click. <br><sub>Next.js · TypeScript · Tiptap · Firebase · Supabase · TeX Live</sub> |
-| ⚡ | <a href="https://github.com/ArjyaDey06/Runmark"><strong>Runmark</strong></a> · <a href="https://runmarkdev.vercel.app/">live</a> | Every red build explains itself. Monitors GitHub Actions, Vercel & Railway deploys and generates AI root-cause reports verified verbatim against real job logs. <br><sub>Next.js · FastAPI · PostgreSQL · Redis · Groq</sub> |
+| ✍️ | **[Texy](https://texy-beta.vercel.app/)** | Collaborative research paper studio. Write in a rich-text editor, import `.zip` journal/university templates, and compile Overleaf-grade LaTeX PDFs in one click. <br><sub>Next.js · TypeScript · Tiptap · Firebase · Supabase · TeX Live</sub> |
+| ⚡ | **[Runmark](https://runmarkdev.vercel.app/)** | Every red build explains itself. Monitors GitHub Actions, Vercel & Railway deploys and generates AI root-cause reports verified verbatim against real job logs. <br><sub>Next.js · FastAPI · PostgreSQL · Redis · Groq</sub> |
 
 ## What I build
 
