@@ -17,7 +17,7 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 | | Project | What it does |
 |:--:|:--|:--|
 | 🎓 | **[DSA Club APSIT Platform](https://dsaclub.apsit.edu.in/)** | Official ecosystem for DSA Club APSIT — member onboarding, event management, attendance tracking, certificate issuance, and blogs. |
-| ✨ | **[UniqCulture](https://www.uniqculture.com/)** | Revamped company website for UniqCulture Discoveries Private Limited. |
+| ✨ | **[UniQCulture](https://www.uniqculture.com/)** | Revamped company website for UniQCulture Discoveries Private Limited. |
 | ✍️ | **[Texy](https://texy-beta.vercel.app/)** | Collaborative research paper studio. Write in a rich-text editor, import `.zip` journal/university templates, and compile Overleaf-grade LaTeX PDFs in one click. <br><sub>Next.js · TypeScript · Tiptap · Firebase · Supabase · TeX Live</sub> |
 | ⚡ | **[Runmark](https://runmarkdev.vercel.app/)** | Every red build explains itself. Monitors GitHub Actions, Vercel & Railway deploys and generates AI root-cause reports verified verbatim against real job logs. <br><sub>Next.js · FastAPI · PostgreSQL · Redis · Groq</sub> |
 
