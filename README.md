@@ -53,7 +53,8 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
 **Lately**
 
 <!-- ACTIVITY:START -->
-- <sub>Dec 7</sub>&nbsp; Pushed to [ArjyaDey06](https://github.com/ArjyaDey06/ArjyaDey06)
+- <sub>Dec 15</sub>&nbsp; Open-sourced [Runmark](https://github.com/ArjyaDey06/Runmark)
+- <sub>Dec 29</sub>&nbsp; Pushed to [ArjyaDey06](https://github.com/ArjyaDey06/ArjyaDey06)
 - <sub>Dec 7</sub>&nbsp; Pushed to [Texy](https://github.com/ArjyaDey06/Texy)
 - <sub>Oct 31</sub>&nbsp; Open-sourced [Texy](https://github.com/ArjyaDey06/Texy)
 <!-- ACTIVITY:END -->
@@ -93,6 +94,6 @@ Based in Thane, IN. **Open to early career software engineering roles** where I 
   <a href="https://github.com/ArjyaDey06"><strong>github.com/ArjyaDey06</strong></a>
   <br />
 <!-- LAST_UPDATED:START -->
-<sub>Refreshed automatically · December 30, 2026</sub>
+<sub>Refreshed automatically · December 31, 2026</sub>
 <!-- LAST_UPDATED:END -->
 </p>
